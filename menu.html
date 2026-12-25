@@ -19,7 +19,7 @@
       <nav class="nav" aria-label="Разделы сайта" data-element="nav">
         <a href="index.html#hookah" data-element="nav-hookah">Кальян</a>
         <a href="menu.html" data-element="nav-menu" class="is-current" aria-current="page">Меню</a>
-        <a href="gallery.html" data-element="nav-atmosphere">Галерея</a>
+        <a href="gallery.html" data-element="nav-atmosphere">Атмосфера</a>
         <a href="contacts.html" data-element="nav-visit">Контакты</a>
       </nav>
       <div data-element="box2" class="site-head__side">
@@ -32,7 +32,7 @@
       <a data-element="btn23" href="index.html">Главная</a>
       <a data-element="btn24" href="index.html#hookah">Кальян</a>
       <a data-element="btn25" href="menu.html" aria-current="page">Меню</a>
-      <a data-element="btn26" href="gallery.html">Галерея</a>
+      <a data-element="btn26" href="gallery.html">Атмосфера</a>
       <a data-element="btn27" href="contacts.html">Контакты</a>
       <a data-element="btn28" href="tel:+79193757574">+7 (919) 375-75-74</a>
     </nav>
@@ -44,12 +44,12 @@
       <div data-element="menu-head-wrap" class="wrap">
         <p class="page-hero__eyebrow" data-element="menu-head-eyebrow">Кухня и напитки</p>
         <h1 class="page-hero__title" data-element="menu-head-title">Меню «Дуку»</h1>
-        <p class="page-hero__lead" data-element="menu-head-lead">Основное — пицца, сэндвичи и десерт, к ним авторский чай и лимонад. Всё это заказывают под кальян.</p>
+        <p class="page-hero__lead" data-element="menu-head-lead">Основное - пицца, сэндвичи и десерт, к ним авторский чай и лимонад. Всё это заказывают под кальян.</p>
       </div>
     </section>
 
     <section class="section" id="menu" data-element="menu" data-element-title="Меню">
-      <div data-element="box7" class="wrap">
+      <div data-element="box7" class="wrap menu-layout">
         <div data-element="box8" class="menu-grid">
           <div class="menu-group" data-element="menu-food">
             <h2 class="menu-group__title" data-element="menu-food-title">Кухня</h2>
@@ -76,28 +76,39 @@
               </li>
             </ul>
           </div>
+          <div class="menu-photos" data-element="menu-photos">
+            <figure class="menu-photo menu-photo--table" data-element="menu-photo-table">
+              <div class="menu-photo__shot" data-element="menu-photo-table-pic">
+                <img src="assets/menu-table.webp" width="580" height="795" loading="lazy" decoding="async" alt="Стол у окна: графин лимонада, сэндвич и кальян" data-element="menu-photo-table-img">
+              </div>
+            </figure>
+            <figure class="menu-photo menu-photo--counter" data-element="menu-photo-counter">
+              <div class="menu-photo__shot" data-element="menu-photo-counter-pic">
+                <img src="assets/menu-drinks.webp" width="800" height="1067" loading="lazy" decoding="async" alt="Стеклянный чайник с чаем на подогреве" data-element="menu-photo-counter-img">
+              </div>
+            </figure>
+          </div>
           <div class="menu-group" data-element="menu-drinks">
             <h2 class="menu-group__title" data-element="menu-drinks-title">Напитки</h2>
             <ul data-element="list2">
               <li class="menu-item" data-element="drink-tea">
                 <span data-element="p24" class="menu-item__name">Авторский чай</span>
                 <span data-element="p25" class="menu-item__price">290 ₽ / 1 л</span>
-                <p data-element="p26" class="menu-item__desc">Изысканные сорта в ярких неожиданных сочетаниях — его гости хвалят отдельно.</p>
+                <p data-element="p26" class="menu-item__desc">Изысканные сорта в ярких неожиданных сочетаниях - его гости хвалят отдельно.</p>
               </li>
               <li class="menu-item" data-element="drink-lemonade">
                 <span data-element="p27" class="menu-item__name">Авторский лимонад</span>
                 <span data-element="p28" class="menu-item__price">290 ₽ / 1 л</span>
-                <p data-element="p29" class="menu-item__desc">Собственные рецепты — освежают и хорошо идут к кальяну.</p>
+                <p data-element="p29" class="menu-item__desc">Собственные рецепты - освежают и хорошо идут к кальяну.</p>
               </li>
             </ul>
           </div>
         </div>
         <p class="menu-note" data-element="menu-note">
           <span data-element="p30">Еду можно взять с собой</span>
-          <span data-element="p31">Чай и лимонад подают литром</span>
+          <span data-element="p31">Чай и лимонад подают объемом 0,5/1 л.</span>
         </p>
         <div class="page-links" data-element="menu-links">
-          <a class="btn btn--accent" href="contacts.html#visit" data-element="menu-link-book">Забронировать стол</a>
           <a class="btn btn--ghost" href="gallery.html" data-element="menu-link-gallery">Посмотреть зал</a>
         </div>
       </div>
@@ -107,7 +118,7 @@
 
   <footer class="site-foot" data-element="footer" data-element-title="Подвал">
     <div data-element="box29" class="wrap site-foot__inner">
-      <a class="logo" href="index.html" data-element="footer-logo">Дуку<span class="logo__dot">.</span></a>
+      <a class="logo" href="index.html" data-element="footer-logo">Дуку<span class="logo__dot"><br></span></a>
       <span data-element="footer-info">Воткинск, ул. Мира, 13 · <a href="tel:+79193757574">+7 (919) 375-75-74</a> · ежедневно с 14:00</span>
       <span class="site-foot__links" data-element="footer-links">
         <a data-element="btn2" href="menu.html">Меню</a>
